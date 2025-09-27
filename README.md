@@ -1,70 +1,189 @@
-# Getting Started with Create React App
+# IELTS Institute Homepage 🎓
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive homepage for a fictional IELTS Institute built with React.js and Tailwind CSS, featuring a beautiful dark/light mode toggle.
 
-## Available Scripts
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-In the project directory, you can run:
+## 🚀 Quick Start
 
-### `npm start`
+### Prerequisites
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Node.js (version 14 or higher)
+- npm or yarn package manager
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Installation
 
-### `npm test`
+1. **Clone the repository**
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+   ```bash
+   git clone <repository-url>
+   cd ielts-homepage
+   ```
 
-### `npm run build`
+2. **Install dependencies**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+   ```bash
+   npm install
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. **Start the development server**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+   ```bash
+   npm start
+   ```
 
-### `npm run eject`
+4. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000) to view the application.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Build for Production
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm run build
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Builds the app for production to the `build` folder with optimized performance.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🎨 Features
 
-## Learn More
+- ✨ **Modern Design**: Clean, professional UI with smooth animations
+- 🌙 **Dark/Light Mode**: Beautiful toggle with system preference detection
+- 📱 **Fully Responsive**: Perfect on desktop, tablet, and mobile devices
+- ⚡ **Fast Performance**: Optimized React components and Tailwind CSS
+- 🎯 **SEO Ready**: Semantic HTML structure and proper accessibility
+- 🔧 **Easy Maintenance**: Well-organized component structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🏗️ Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+src/
+├── components/
+│   ├── Navbar.js          # Navigation with dark mode toggle
+│   ├── Hero.js            # Main landing section
+│   ├── Features.js        # IELTS features showcase
+│   ├── Testimonials.js    # Student success stories
+│   ├── Footer.js          # Site footer with links
+│   └── DarkModeToggle.js  # Reusable toggle component
+├── contexts/
+│   └── DarkModeContext.js # Dark mode state management
+├── App.js                 # Main application component
+└── index.js              # Application entry point
+```
 
-### Code Splitting
+## 🎯 Design Choices & Architecture
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### **Dark Mode Implementation**
 
-### Analyzing the Bundle Size
+- **Context API Pattern**: Centralized state management using React Context
+- **Local Storage Persistence**: User preference saved across sessions
+- **System Theme Detection**: Automatically detects user's OS theme preference
+- **Class-based Strategy**: Uses Tailwind's `dark:` prefix for efficient styling
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### **Component Architecture**
 
-### Making a Progressive Web App
+- **Functional Components**: Modern React with hooks for better performance
+- **Single Responsibility**: Each component handles one specific section
+- **Reusable Components**: Toggle component can be used anywhere in the app
+- **Props Interface**: Clean prop passing for customization
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### **Styling Strategy**
 
-### Advanced Configuration
+- **Utility-First CSS**: Tailwind CSS for rapid, consistent development
+- **Design System**: Consistent color palette and spacing throughout
+- **Responsive Design**: Mobile-first approach with breakpoint-specific styling
+- **Smooth Transitions**: 300ms transitions for professional feel
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### **User Experience Decisions**
 
-### Deployment
+- **Gradient Backgrounds**: Eye-catching hero section with preserved gradients in dark mode
+- **Professional Toggle**: Animated sun/moon icons with smooth state transitions
+- **Accessible Design**: Proper ARIA labels, focus states, and keyboard navigation
+- **Loading Performance**: Optimized images and minimal dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### **Technical Considerations**
 
-### `npm run build` fails to minify
+- **SEO Optimization**: Semantic HTML structure and proper heading hierarchy
+- **Performance**: Efficient re-renders with proper React patterns
+- **Maintainability**: Clear file organization and component separation
+- **Cross-browser**: Compatible with modern browsers
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🌟 Key Components
+
+### Dark Mode Toggle
+
+- Professional switch design with animated icons
+- Smooth transitions and hover effects
+- Accessible with proper ARIA attributes
+- Available in two sizes (regular and large)
+
+### Responsive Navigation
+
+- Mobile hamburger menu with smooth animations
+- Desktop horizontal layout with proper spacing
+- Integrated dark mode toggle in both layouts
+
+### Hero Section
+
+- Eye-catching gradient backgrounds
+- Student illustration from public assets
+- Call-to-action buttons with hover effects
+- Responsive text sizing and layout
+
+### Features Cards
+
+- Grid layout with consistent spacing
+- Icon integration with proper sizing
+- Hover effects and smooth transitions
+- Dark mode compatible styling
+
+### Testimonials Section
+
+- Student success stories with ratings
+- Statistics display with animated counters
+- Flag emojis for international appeal
+- Card-based layout with shadows
+
+## 🛠️ Available Scripts
+
+- `npm start` - Runs development server
+- `npm build` - Creates production build
+- `npm test` - Runs test suite
+- `npm eject` - Ejects from Create React App (one-way operation)
+
+## 📱 Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## 🎨 Color Palette
+
+### Light Mode
+
+- Primary: Blue (#3B82F6)
+- Background: White (#FFFFFF)
+- Text: Gray shades (#1F2937, #6B7280, #9CA3AF)
+
+### Dark Mode
+
+- Primary: Light Blue (#60A5FA)
+- Background: Dark Gray (#111827, #1F2937)
+- Text: Light Gray shades (#F9FAFB, #D1D5DB, #9CA3AF)
+
+## 🚀 Future Enhancements
+
+- [ ] Animation library integration (Framer Motion)
+- [ ] Course booking functionality
+- [ ] Multi-language support
+- [ ] PWA capabilities
+- [ ] Advanced animations and micro-interactions
+
+## 📄 License
+
+This project is created for educational purposes as part of an assignment.
+
+---
+
+Made with ❤️ for IELTS students worldwide
